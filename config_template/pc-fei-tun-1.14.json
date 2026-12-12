@@ -6,13 +6,14 @@
   "dns": {
     "servers": [
       {
-        "type": "h3",
+        "type": "https",
         "tag": "proxyDns",
         "detour": "proxy",
         "domain_resolver": "localDns",
         "server": "cloudflare-dns.com",
         "server_port": 443,
         "tls": {
+		  "enabled": true, 
           "server_name": "cloudflare-dns.com"
         },
         "path": "/dns-query"
